@@ -7,6 +7,7 @@
       "source": "/(.*)",
       "headers": {
         "X-Content-Type-Options": "nosniff",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self' 'sha256-i2+3sKG8kYDmkim0BNvMWOz+7NVx6nVdo9G/c1ywUu0='; frame-ancestors 'none'",
         "Referrer-Policy": "strict-origin-when-cross-origin",
         "X-Frame-Options": "DENY",
         "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
